@@ -59,13 +59,6 @@ For the optional zero-shot benchmarks, the original notebook specifies `chronos-
 
 The [source file map](docs/source-map.tsv) lists every file in the original Dropbox folder, its destination and its original SHA-256 checksum. Exact duplicate source files share one destination. Distinct notebooks and both simulation variants are included.
 
-## Reading the relative-error figures
-
-The supplied relative-error notebook lists seven methods per condition. The shared files contain per-time-step series for TK-GCN, DMD, LSTM, VAR and Koopman. ST-GCN and Graph WaveNet training notebooks and historical plot outputs are included. The six standalone error series for those two baselines were absent from the source folder. A fresh run names each omitted series and plots the available methods. If the matching files are added to `results/errors/` or the respective baseline run directory, it includes them automatically. The saved figures embedded in the notebook are historical outputs.
-
-The original notebook uses the healthy reference `U_val_health[:, 200:500]` as the denominator for **all three** relative-error panels, including both unhealthy conditions. The distributed notebook preserves that calculation. The scenario-specific references are `U_val_unhealth.mat` and `U_val_unhealth_2.mat`. A scenario-specific recalculation would constitute a separate analysis. The supplied reconstructions and error files retain their original numerical values.
-
-The VAR example in the DMD/VAR notebook seeds its forecast with the first 32 observed validation frames and copies those values into the start of the forecast. Take this initialization into account when comparing early-horizon errors.
 
 ## Attribution
 
