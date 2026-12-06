@@ -21,17 +21,8 @@ Each input MATLAB file contains an array named `U`. A row follows one mesh verte
 
 ## Run the models
 
-The setup below targets Python 3.12 on Linux with CPU wheels. Create the environment from the repository root. For a CUDA build, select compatible PyTorch and PyG extension wheels for the same PyTorch and CUDA versions before installing the other requirements. [PyG installation guide](https://pytorch-geometric.readthedocs.io/en/latest/install/installation.html)
+The CPU used in this research is Intel Core i7-14700 processor featuring 20 cores (8 Performance-cores and 12 Efficient-cores). The GPU used in this research is NVIDIA RTX A4000 GPU with 32 GB of dedicated memory. The workstation used also has 32 GB RAM and a 2TB solid-state drive (SSD); The model training is carried on PyTorch (version: 2.5.1+cu118) 
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
-python -m pip install torch-scatter==2.1.2 torch-spline-conv==1.2.2 torch-cluster==1.6.3 \
-  --only-binary=:all: -f https://data.pyg.org/whl/torch-2.5.0+cpu.html
-python -m pip install -r requirements.txt
-python -m jupyter lab
-```
 
 1. Open [stage one](notebooks/training/01_koopman_gcn.ipynb) to train the Koopman-enhanced GCN. The precomputed graph hierarchy is in `data/graph/`. The optional [mesh notebook](notebooks/training/mesh_to_graph.ipynb) rebuilds a hierarchy in its own run directory.
 2. Open [stage two](notebooks/training/02_latent_transformer.ipynb) to train the Transformer on latent trajectories. Its default input and bundled encoder both use the unhealthy 0328 simulation. To change conditions, set `DATASET_FILE`; the notebook selects the matching bundled weights. To use a newly trained encoder instead, set `USE_RETRAINED_ENCODER = True` after running stage one with the same input. The three supplied checkpoints contain the first-stage model only.
