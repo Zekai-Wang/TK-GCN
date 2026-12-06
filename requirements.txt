@@ -1,0 +1,20 @@
+# Install the platform-specific PyTorch/PyG wheels first (see README).
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+matplotlib>=3.8,<3.11
+scikit-learn>=1.4,<1.7
+torch==2.5.1
+torch-geometric==2.6.1
+torch-scatter==2.1.2
+torch-cluster==1.6.3
+torch-spline-conv==1.2.2
+torchdiffeq>=0.2.5,<0.3
+h5py>=3.10
+networkx>=3
+typing-extensions>=4.8
+tqdm
+pydmd
+statsmodels>=0.14
+jupyterlab
+ipykernel

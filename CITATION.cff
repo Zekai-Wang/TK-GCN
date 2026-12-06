@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use TK-GCN, please cite the accompanying paper."
+title: "TK-GCN"
+authors:
+  - family-names: Wang
+    given-names: Zekai
+  - family-names: Yao
+    given-names: Bing
+preferred-citation:
+  type: article
+  title: "Transformer with Koopman-Enhanced Graph Convolutional Network for Spatiotemporal Dynamics Forecasting"
+  authors:
+    - family-names: Wang
+      given-names: Zekai
+    - family-names: Yao
+      given-names: Bing
+  year: 2025
+  journal: arXiv
+  url: "https://arxiv.org/abs/2507.03855"
