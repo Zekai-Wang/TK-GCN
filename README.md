@@ -28,7 +28,6 @@ The CPU used in this research is Intel Core i7-14700 processor featuring 20 core
 2. Open [stage two](notebooks/training/02_latent_transformer.ipynb) to train the Transformer on latent trajectories. Its default input and bundled encoder both use the unhealthy 0328 simulation. To change conditions, set `DATASET_FILE`; the notebook selects the matching bundled weights. To use a newly trained encoder instead, set `USE_RETRAINED_ENCODER = True` after running stage one with the same input. The three supplied checkpoints contain the first-stage model only.
 3. To inspect the saved study outputs without retraining, open [relative forecast errors](notebooks/analysis/relative_error.ipynb) or run [the MATLAB snapshot figure](matlab/HSP_overtime.m). The MATLAB figure reads the healthy reference and predictions directly from the distributed files.
 
-Start Jupyter in the repository root or a subdirectory. New experiment outputs go under `runs/`. The research notebooks retain their original cell outputs, experiment defaults and manual switches. Stage one retains the original example validation offset of 200. Its new forecast filenames record the input and offset. When changing a dataset or forecast origin in an ablation or baseline notebook, review the output labels before comparing runs.
 
 ## Experiments and files
 
@@ -47,9 +46,6 @@ Start Jupyter in the repository root or a subdirectory. New experiment outputs g
 | [matlab](matlab/) | Reconstruction snapshots, surface mapping and comparison video scripts |
 
 For the optional zero-shot benchmarks, the original notebook specifies `chronos-forecasting>=2.2,<3` and `timesfm[torch]==2.0.2`. Use a separate environment for those models and install their required PyTorch build. Weights are downloaded on first use. The PINN and foundation-model command-line programs both accept `--run_all_three`.
-
-The [source file map](docs/source-map.tsv) lists every file in the original Dropbox folder, its destination and its original SHA-256 checksum. Exact duplicate source files share one destination. Distinct notebooks and both simulation variants are included.
-
 
 ## Attribution
 
