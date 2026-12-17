@@ -1,6 +1,6 @@
 # TK-GCN
 
-Code, simulated cardiac electrical activity and saved forecasts for *Transformer with Koopman-Enhanced Graph Convolutional Network for Spatiotemporal Systems: Applications to Cardiac Electrodynamics Forecasting*, by Zekai Wang and Bing Yao. TK-GCN first learns a spatial embedding with a Koopman-enhanced graph convolutional network. A Transformer then forecasts how that embedding evolves. [Paper on arXiv](https://arxiv.org/abs/2507.03855)
+Code, simulated cardiac electrical activity and saved forecasts for *Transformer with Koopman-Enhanced Graph Convolutional Network for Spatiotemporal Systems: Applications to Cardiac Electrodynamics Forecasting*, by Zekai Wang and Bing Yao. TK-GCN first learns a spatial embedding with a Koopman-enhanced graph convolutional network. A Transformer then forecasts how that embedding evolves. [Paper on IISE Transactions]([https://arxiv.org/abs/2507.03855](https://www.tandfonline.com/doi/full/10.1080/24725854.2026.2781926))
 
 ## Start with the data
 
